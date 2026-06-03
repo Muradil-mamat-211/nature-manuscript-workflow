@@ -811,6 +811,7 @@ nature-figure
 nature-polishing
 nature-reviewer
 nature-data
+nature-response
 ```
 
 ---
@@ -850,27 +851,7 @@ nature-data
 
 ---
 
-## 11. 推荐工作顺序
-
-建议按下面顺序使用：
-
-```text
-1. 填写 notes.md
-2. 放入 data/raw/
-3. 运行 /nature-manuscript
-4. 生成或更新 claims.md
-5. 生成或更新 results.md
-6. 生成或更新 figure_plan.md
-7. 生成或更新 references.md
-8. 写出 drafts/full_draft_v1.md
-9. 使用 nature-reviewer 生成 reviewer_comments.md
-10. 根据 revision_plan.md 修改初稿
-11. 使用 nature-polishing 生成 polished draft
-```
-
----
-
-## 12. 注意事项
+## 11. 注意事项
 
 本项目不是自动编造论文的工具。
 
@@ -897,7 +878,7 @@ nature-data
 
 ---
 
-## 13. 一句话总结
+## 12. 一句话总结
 
 这个项目把 `nature-skills` 从一组独立 skills，组织成了一个 Claude Code 可调用的科研论文初稿 pipeline。
 
