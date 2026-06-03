@@ -1,0 +1,3 @@
+[submodule "external/nature-skills"]
+	path = external/nature-skills
+	url = https://github.com/Yuan1z0825/nature-skills.git
