@@ -126,6 +126,7 @@ skills_demo_manuscripts/
 │   │   ├── nature-academic-search.md
 │   │   ├── nature-figure.md
 │   │   ├── nature-reviewer.md
+|   |   ├── nature-response.md
 │   │   └── nature-data.md
 │   └── commands/
 │       └── nature-manuscript.md
